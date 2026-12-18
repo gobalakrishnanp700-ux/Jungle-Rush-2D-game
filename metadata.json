@@ -1,0 +1,6 @@
+{
+  "name": "JUNGLE RUSH 2D",
+  "description": "A vibrant cartoon-style 2D endless jungle runner built with React, TypeScript, HTML5 Canvas, and Web Audio API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

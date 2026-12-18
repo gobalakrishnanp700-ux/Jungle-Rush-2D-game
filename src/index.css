@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Fredoka', ui-rounded, system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.jungle-btn-primary {
+  background: linear-gradient(180deg, #fbbf24 0%, #f59e0b 65%, #d97706 100%);
+  color: #1f1302;
+  box-shadow:
+    0 5px 0 #92400e,
+    0 10px 24px rgba(10, 28, 16, 0.45),
+    inset 0 2px 0 rgba(255, 255, 255, 0.45);
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 140ms cubic-bezier(0.16, 1, 0.3, 1), filter 140ms ease;
+}
+
+.jungle-btn-primary:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+  box-shadow:
+    0 6px 0 #92400e,
+    0 14px 28px rgba(10, 28, 16, 0.5),
+    inset 0 2px 0 rgba(255, 255, 255, 0.55);
+}
+
+.jungle-btn-primary:active {
+  transform: translateY(3px);
+  box-shadow:
+    0 2px 0 #92400e,
+    0 4px 12px rgba(10, 28, 16, 0.4),
+    inset 0 2px 0 rgba(255, 255, 255, 0.35);
+}
+
+.jungle-btn-secondary {
+  background: linear-gradient(180deg, #1b4d34 0%, #123724 100%);
+  color: #f3f7e8;
+  border: 1.5px solid rgba(163, 230, 53, 0.3);
+  box-shadow:
+    0 4px 0 #092014,
+    0 8px 18px rgba(5, 18, 10, 0.4);
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 140ms cubic-bezier(0.16, 1, 0.3, 1), background-color 140ms ease;
+}
+
+.jungle-btn-secondary:hover {
+  background: linear-gradient(180deg, #225e40 0%, #16442d 100%);
+  transform: translateY(-1px);
+}
+
+.jungle-btn-secondary:active {
+  transform: translateY(2px);
+  box-shadow:
+    0 2px 0 #092014,
+    0 4px 10px rgba(5, 18, 10, 0.35);
+}
+
+.jungle-panel {
+  background: linear-gradient(180deg, rgba(16, 46, 29, 0.94) 0%, rgba(10, 31, 19, 0.96) 100%);
+  border: 2px solid rgba(190, 242, 100, 0.22);
+  box-shadow:
+    0 24px 60px rgba(4, 15, 8, 0.65),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+@keyframes modalEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-modal-enter {
+  animation: modalEnter 180ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-modal-enter {
+    animation: none;
+  }
+  .jungle-btn-primary,
+  .jungle-btn-secondary {
+    transition: none;
+  }
+}
